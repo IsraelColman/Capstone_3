@@ -1,4 +1,8 @@
 # Capstone_3 
+
+## 10 min Video Link
+https://www.dropbox.com/scl/fo/murogtkl8e3crslil1vom/ALP7MlJWR3m2DLwa-vKN_2U?rlkey=c9pygrf1my5ajpm0abgyjgs52&st=ixnxokln&dl=0
+
 ## Israel Colman
 ### Analyzing EmporiUm sales data in the Northeast Region 
 
